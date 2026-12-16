@@ -67,11 +67,9 @@ section{margin:0 0 8px}ol,ul{padding-left:20px}li{margin:4px 0}
 <script>(function(){var R=[.2,.3,.5,.533],G=[62000,55000,45000,45000],P=[100000,90000,80000,80000];
 function f(n){return Math.round(n).toLocaleString('ko-KR')+'원'}
 function run(){var t=+document.getElementById('cpT').value,a=Math.max(0,+document.getElementById('cpA').value||0),b=Math.max(0,+document.getElementById('cpB').value||0),tot=a+b;
-var opts=[['환급형('+(R[t]*100).toFixed(1).replace('.0','')+'% 돌려받기)',tot*(1-R[t])]];
-if(b===0)opts.push(['정액형 일반(최대 '+f(G[t])+')',Math.min(tot,G[t])]);
-opts.push(['정액형 플러스(최대 '+f(P[t])+')',Math.min(tot,P[t])]);
+var opts=[['환급형('+(R[t]*100).toFixed(1).replace('.0','')+'% 돌려받기)',tot*(1-R[t])],['정액형 일반(버스·지하철 '+f(G[t])+' 넘는 만큼 환급)',tot-Math.max(0,a-G[t])],['정액형 플러스(전체 '+f(P[t])+' 넘는 만큼 환급)',tot-Math.max(0,tot-P[t])]];
 opts.sort(function(x,y){return x[1]-y[1]});var best=opts[0];
-document.getElementById('cpR').innerHTML='<div class="big">실제 내는 돈 약 <b>'+f(best[1])+'</b></div><p>자동 적용될 방식: <b>'+best[0]+'</b> · 원래 요금 '+f(tot)+' → <b>'+f(tot-best[1])+' 아낌</b></p><p style="font-size:13px;color:#5b6573">서울시 공개 요금표로 계산한 추정치예요. 실제 금액은 K-패스 누리집·앱의 예상 환급금에서 확인하세요.'+(b>0?' 광역 이용이 있으면 정액형 일반은 계산에서 뺐어요.':'')+'</p>'}
+document.getElementById('cpR').innerHTML='<div class="big">실제 내는 돈 약 <b>'+f(best[1])+'</b></div><p>자동 적용될 방식: <b>'+best[0]+'</b> · 원래 요금 '+f(tot)+' → <b>'+f(tot-best[1])+' 아낌</b></p><p style="font-size:13px;color:#5b6573">서울시 공개 요금표로 계산한 추정치예요. 실제 금액은 K-패스 누리집·앱의 예상 환급금에서 확인하세요.'+'</p>'}
 ['cpT','cpA','cpB'].forEach(function(id){document.getElementById(id).addEventListener('input',run)});run()})()</script>
 
 <h2>사람별로 계산해 보면</h2>
@@ -94,7 +92,7 @@ document.getElementById('cpR').innerHTML='<div class="big">실제 내는 돈 약
 
 <h2>앞으로 생길 서울시 추가 혜택</h2>
 <p>제대군인 청년 할인(만 42세까지), 따릉이 연계 할인, 문화시설 연계 할인은 서울시가 연내 적용을 예정하고 있어요. 적용되면 이 글에 바로 반영할게요.</p>
-<a class="go" href="https://korea-pass.kr">K-패스 누리집에서 내 환급금 확인하기 →</a><h2>다음으로 많이 보는 정보</h2><div class="cards"><a class="card" href="/kpass-modu-card-2026/"><div class="t">K-패스 ‘모두의 카드’, 나도 돌려받을 수 있을까?</div><div class="m">버스·지하철 자주 타는데 아직 K-패스 등록 안 했다면 매달 돈을 흘리고 있는 거예요. 2026년부터는 많이 탈수록 더 돌려받는 ‘모두의 카드’ 방식까지 자동으로 붙어요.</div></a></div><h2>자주 묻는 질문</h2><dl class="faq"><dt>기후동행카드를 새로 사야 하나요?</dt><dd>카드사 카드나 선불카드를 K-패스 누리집에 등록하면 됩니다. 기존 모두의 카드(K-패스) 이용자는 자동 적용돼요.</dd><dt>4~9월에 있던 반값 할인은 지금도 되나요?</dt><dd>모두의 카드 고유가 추가 할인은 2026년 4월 1일~9월 30일 한시 적용이었어요. 연장 여부는 정부 발표를 확인하세요.</dd></dl><h2>출처</h2><ul class="src"><li><a href="https://mediahub.seoul.go.kr/archives/2019060" rel="nofollow">서울시 내 손안에 서울 — 9월 시행 기후동행패스 Q&amp;A</a></li><li><a href="https://news.seoul.go.kr/traffic/archives/510651" rel="nofollow">서울시 교통분야 누리집 — 기후동행카드 소개·요금</a></li><li><a href="https://korea-pass.kr" rel="nofollow">K-패스 공식 누리집</a></li></ul>
+<a class="go" href="https://korea-pass.kr">K-패스 누리집에서 내 환급금 확인하기 →</a><h2>다음으로 많이 보는 정보</h2><div class="cards"><a class="card" href="/kpass-modu-card-2026/"><div class="t">모두의카드(K-패스), 나는 이번 달 얼마 돌려받을까?</div><div class="m">버스·지하철 타면서 모두의카드(K-패스) 등록 안 했다면 매달 돈을 흘리는 거예요. 내가 사는 곳과 한 달 교통비만 넣으면 이번 달 환급금이 바로 나와요.</div></a></div><h2>자주 묻는 질문</h2><dl class="faq"><dt>기후동행카드를 새로 사야 하나요?</dt><dd>카드사 카드나 선불카드를 K-패스 누리집에 등록하면 됩니다. 기존 모두의 카드(K-패스) 이용자는 자동 적용돼요.</dd><dt>4~9월에 있던 반값 할인은 지금도 되나요?</dt><dd>모두의 카드 고유가 추가 할인은 2026년 4월 1일~9월 30일 한시 적용이었어요. 연장 여부는 정부 발표를 확인하세요.</dd></dl><h2>출처</h2><ul class="src"><li><a href="https://mediahub.seoul.go.kr/archives/2019060" rel="nofollow">서울시 내 손안에 서울 — 9월 시행 기후동행패스 Q&amp;A</a></li><li><a href="https://news.seoul.go.kr/traffic/archives/510651" rel="nofollow">서울시 교통분야 누리집 — 기후동행카드 소개·요금</a></li><li><a href="https://korea-pass.kr" rel="nofollow">K-패스 공식 누리집</a></li></ul>
 <p class="note">이 사이트는 정부·지자체·공공기관의 공식 안내를 정리한 생활 정보 페이지입니다. 제도는 바뀔 수 있으니 신청 전 공식 누리집에서 최종 확인하세요.</p></main>
 <footer><div class="in"><a href="/">홈</a><a href="/about/">소개</a><a href="/contact/">문의</a><a href="/terms/">이용약관</a><a href="/privacy/">개인정보처리방침</a><br>운영: 머니프레스 편집팀 · help@heyinfo.co.kr</div></footer>
 </body></html>
