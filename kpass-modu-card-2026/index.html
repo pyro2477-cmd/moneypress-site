@@ -33,14 +33,31 @@ section{margin:0 0 8px}ol,ul{padding-left:20px}li{margin:4px 0}
 .src{font-size:13.5px}.src li{margin:2px 0}
 .hero{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:12px 0}
 .hero h1{margin-top:0}
+/* 토스식 컴포넌트 */
+body{background:#f2f4f6}h1{font-size:25px;letter-spacing:-.4px}
+h2{font-size:20px;border-left:0;padding-left:0;margin:36px 0 12px;letter-spacing:-.3px}
+.sum,.calc,.res,table{border:0;border-radius:16px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.nav .in{max-width:760px;margin:0 auto;padding:0 10px;display:flex;gap:4px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.nav a{display:inline-block;padding:11px 10px;font-size:14.5px;font-weight:600;color:var(--sub)!important}.nav a.on{color:var(--ink)!important;box-shadow:inset 0 -2px 0 var(--ink)}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.kpi div{background:#fff;border-radius:16px;padding:14px 10px;text-align:center}
+.kpi b{display:block;font-size:22px;color:var(--navy);letter-spacing:-.5px;line-height:1.25}.kpi span{font-size:12.5px;color:var(--sub);line-height:1.4;display:block;margin-top:4px}
+.pc{background:#fff;border-radius:16px;padding:16px;margin:10px 0}.pc .who{font-size:13px;color:var(--sub)}.pc .h{font-weight:800;font-size:17px;margin:2px 0 10px}
+.pc .row{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid #f0f1f3;font-size:15px}.pc .row.best{color:var(--navy);font-weight:800}.pc .row.best::after{content:"자동 적용";font-size:11.5px;background:var(--navy);color:#fff;border-radius:6px;padding:1px 6px;margin-left:6px;align-self:center;order:3}
+.pc .row span:last-child{margin-left:auto}
+.trap{counter-reset:t;list-style:none;padding:0;margin:10px 0}.trap li{counter-increment:t;background:#fff;border-radius:16px;padding:14px 16px 14px 52px;margin:8px 0;position:relative;font-size:15px}
+.trap li::before{content:counter(t);position:absolute;left:16px;top:14px;width:24px;height:24px;border-radius:50%;background:#ffe8e8;color:#e03131;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+.trap li b:first-child{display:block;font-size:16px;margin-bottom:2px}
+.steps{list-style:none;padding:0;counter-reset:s}.steps li{counter-increment:s;display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:16px;padding:14px 16px;margin:8px 0}
+.steps li::before{content:counter(s);flex:0 0 26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.chk{font-size:13px;color:var(--sub);background:#fff;border-radius:12px;padding:10px 14px;margin:10px 0}
 .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0}.tw table{min-width:100%}.tw th{width:auto;white-space:nowrap}.tw td.n{white-space:nowrap}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "모두의카드(K-패스) 환급금 계산기 — 사는 지역·나이별 기준금액, 이번 달 얼마 돌려받나 확인", "description": "모두의카드(K-패스) 환급금을 지역(수도권·일반지방권·우대·특별지원)과 유형(일반·청년·어르신·다자녀·저소득)별로 바로 계산해 보세요. 국토교통부 기준금액 표, 10월부터 바뀐 점, 환급 못 받는 경우 5가지를 정리했습니다.", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "머니프레스 편집팀"}, "mainEntityOfPage": "https://moneypress.co.kr/kpass-modu-card-2026/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://moneypress.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "모두의카드(K-패스), 나는 이번 달 얼마 돌려받을까?", "item": "https://moneypress.co.kr/kpass-modu-card-2026/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "기본형·일반형·플러스형 중 하나를 골라야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 매달 이용 내역을 비교해 가장 많이 돌려주는 방식이 자동 적용돼요. 서로 더해서 주지는 않아요."}}, {"@type": "Question", "name": "65세 이상도 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 2026년부터 어르신 유형이 생겨 기본형 환급률이 30%예요."}}, {"@type": "Question", "name": "환급금은 언제 들어오나요?", "acceptedAnswer": {"@type": "Answer", "text": "이용한 달의 다음 달 초 7영업일 안에 카드사로 지급돼요."}}]}]}</script></head><body>
-<div class="top"><div class="in"><a href="/">머니프레스</a><a class="s" href="/about/">소개</a></div></div>
-<main><div class="bc"><a href="/">홈</a> › 모두의카드(K-패스), 나는 이번 달 얼마 돌려받을까?</div><h1>모두의카드(K-패스), 나는 이번 달 얼마 돌려받을까?</h1><div class="sum lead">버스·지하철 타면서 모두의카드(K-패스) 등록 안 했다면 매달 돈을 흘리는 거예요. 내가 사는 곳과 한 달 교통비만 넣으면 이번 달 환급금이 바로 나와요.</div><div class="upd">기준일 2026-12-16 · 공식 발표·보도 자료 기준</div><div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7906737250761208" data-ad-slot="3713480570" data-ad-format="auto" data-full-width-responsive="true"></ins><script>if(!window.__noad)(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
-<h2>3줄 요약</h2>
-<div class="sum">① 한 달에 <b>15번 이상</b> 버스·지하철을 타면 돌려받아요.<br>② 돌려받는 방식이 3가지(기본형·일반형·플러스형)인데, <b>가장 많이 주는 걸 자동으로</b> 골라줘요.<br>③ 기준금액은 <b>주민등록상 사는 지역</b>과 나이·가구 유형마다 달라요. 아래 계산기로 바로 확인하세요.</div>
+<div class="top"><div class="in"><a href="/">머니프레스</a><a class="s" href="/about/">소개</a></div></div><nav class="nav"><div class="in"><a href="/">전체</a><a href="/category/transport/" class=on>교통비 아끼기</a><a href="/category/telecom/">통신비·고정비</a><a href="/category/points/">포인트·앱테크</a></div></nav>
+<main><div class="bc"><a href="/">홈</a> › <a href="/category/transport/">교통비 아끼기</a></div><h1>모두의카드(K-패스), 나는 이번 달 얼마 돌려받을까?</h1><div class="sum lead">버스·지하철 타면서 모두의카드(K-패스) 등록 안 했다면 매달 돈을 흘리는 거예요. 내가 사는 곳과 한 달 교통비만 넣으면 이번 달 환급금이 바로 나와요.</div><div class="upd">최종 확인 2026-12-16 · 머니프레스 편집팀 · <a href="/editorial/">출처·수정 원칙</a></div><div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7906737250761208" data-ad-slot="3713480570" data-ad-format="auto" data-full-width-responsive="true"></ins><script>if(!window.__noad)(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+<div class="kpi"><div><b>월 15회</b><span>이상 타야<br>환급 대상</span></div><div><b>최대 3종</b><span>중 가장 큰 금액<br>자동 적용</span></div><div><b>다음 달 초</b><span>7영업일 안에<br>카드사로 입금</span></div></div>
+<p>기준금액은 <b>주민등록상 사는 지역</b>과 나이·가구 유형에 따라 달라요. 아래 계산기에 두 칸만 넣어 보세요.</p>
 
-<div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7906737250761208" data-ad-slot="3713480570" data-ad-format="auto" data-full-width-responsive="true"></ins><script>if(!window.__noad)(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><h2>내 환급금 바로 계산하기</h2>
+<h2>내 환급금 바로 계산하기</h2>
 <div class="calc" id="kp">
 <label class="fl">사는 지역 (주민등록 기준)<select id="kpR"><option value="0">수도권</option><option value="1">일반 지방권</option><option value="2">우대지원지역</option><option value="3">특별지원지역</option></select></label>
 <label class="fl">나는<select id="kpT"><option value="0">일반</option><option value="1">청년·2자녀·어르신(65세+)</option><option value="2">3자녀 이상</option><option value="3">저소득층</option></select></label>
@@ -58,7 +75,7 @@ var best=o.slice().sort(function(x,y){return y[1]-x[1]})[0];
 kpO.innerHTML='<div class="big">이번 달 환급 예상 <b>'+f(best[1])+'</b></div><p>자동 적용: <b>'+best[0]+'</b></p><p style="font-size:14px">'+o.map(function(x){return x[0]+': '+f(x[1])}).join('<br>')+'</p><p style="font-size:13px;color:#5b6573">국토교통부 기준금액으로 계산한 추정치예요(출퇴근 시차시간 추가 환급 제외). 월 15회 이상 이용해야 하고, 정확한 금액은 모두의카드 앱·누리집에서 확인하세요.</p>'}
 [kpR,kpT,kpA,kpB].forEach(function(e){e.addEventListener('input',run)});run()})()</script>
 
-<h2>지역·유형별 기준금액 한눈에</h2>
+<div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7906737250761208" data-ad-slot="3713480570" data-ad-format="auto" data-full-width-responsive="true"></ins><script>if(!window.__noad)(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><h2>지역·유형별 기준금액 한눈에</h2>
 <p>한 달 교통비가 이 금액을 넘으면 <b>넘은 만큼 전부</b> 돌려받아요. (2026년 10월 이용분부터 적용 중인 기준)</p>
 <div class="tw"><table>
 <tr><th rowspan="2">사는 곳</th><th colspan="2">일반</th><th colspan="2">청년·2자녀·어르신</th><th colspan="2">3자녀 이상·저소득</th></tr>
@@ -71,12 +88,11 @@ kpO.innerHTML='<div class="big">이번 달 환급 예상 <b>'+f(best[1])+'</b></
 <p><b>일반형</b>은 1회 요금(환승 포함)이 3천원 미만인 버스·지하철에만, <b>플러스형</b>은 광역버스·GTX·신분당선까지 모든 대중교통에 적용돼요.</p>
 
 <h2>국토교통부 예시로 보면</h2>
-<div class="tw"><table>
-<tr><th>누구</th><th>한 달 교통비</th><th>기본형</th><th>일반형</th><th>플러스형</th></tr>
-<tr><td>부산 사는 직장인 (일반, 일반 지방권)<br><small>시내버스·지하철만</small></td><td class="n">11만원</td><td class="n">2.2만원</td><td class="n"><b>5.5만원</b></td><td class="n">1.5만원</td></tr>
-<tr><td>경기 화성 사는 대학생 (청년, 수도권)<br><small>시내버스 6만 + GTX 9만</small></td><td class="n">15만원</td><td class="n">4.5만원</td><td class="n">0.5만원</td><td class="n"><b>6만원</b></td></tr>
-</table></div>
-<p>같은 15만원을 써도 <b>광역버스·GTX가 섞이면 플러스형</b>, 시내버스·지하철만 타면 <b>일반형</b>이 유리해지는 구조예요. 굵은 글씨가 자동으로 적용된 금액이에요.</p>
+<div class="pc"><div class="who">부산 · 일반 · 일반 지방권</div><div class="h">시내버스·지하철로 한 달 11만원</div>
+<div class="row"><span>기본형 (20%)</span><span>2.2만원</span></div><div class="row best"><span>일반형 (5.5만 넘는 만큼)</span><span>5.5만원</span></div><div class="row"><span>플러스형 (9.5만 넘는 만큼)</span><span>1.5만원</span></div></div>
+<div class="pc"><div class="who">경기 화성 · 청년 · 수도권</div><div class="h">시내버스 6만 + GTX 9만 = 15만원</div>
+<div class="row"><span>기본형 (30%)</span><span>4.5만원</span></div><div class="row"><span>일반형 (5.5만 넘는 만큼)</span><span>0.5만원</span></div><div class="row best"><span>플러스형 (9만 넘는 만큼)</span><span>6만원</span></div></div>
+<p>같은 돈을 써도 <b>광역버스·GTX가 섞이면 플러스형</b>, 시내버스·지하철만 타면 <b>일반형</b>이 유리해지는 구조예요. 고를 필요 없이 큰 쪽이 자동으로 들어가요.</p>
 
 <h2>어디까지 적용되나 · 카드는 어디서</h2>
 <div class="tw"><table>
@@ -94,18 +110,18 @@ kpO.innerHTML='<div class="big">이번 달 환급 예상 <b>'+f(best[1])+'</b></
 </table></div>
 
 <h2>이러면 못 받아요 (꼭 확인)</h2>
-<ol>
-<li><b>한 달 15번 미만으로 탔다</b> — 환급 조건이 월 15회 이상이에요.</li>
-<li><b>카드를 재발급·갱신하고 번호를 안 바꿨다</b> — 등록된 카드번호와 실제 카드번호가 다르면 환급이 제한될 수 있어요. 앱에서 등록 카드번호부터 확인하세요.</li>
-<li><b>카드만 만들고 누리집·앱 등록을 안 했다</b> — 발급 + 회원가입 + 카드 등록까지 해야 해요.</li>
-<li><b>반값 기준으로 계산했다</b> — 기준금액 50% 인하는 2026년 9월 이용분까지였어요. 10월부터는 위 표의 원래 금액으로 계산해요.</li>
-<li><b>여행지 기준으로 생각했다</b> — 기준금액은 내가 탄 곳이 아니라 <b>주민등록상 사는 지역</b>으로 정해져요.</li>
+<ol class="trap">
+<li><b>한 달 15번 미만으로 탔다</b> 환급 조건이 월 15회 이상이에요.</li>
+<li><b>카드를 재발급·갱신하고 번호를 안 바꿨다</b> 등록된 카드번호와 실제 카드번호가 다르면 환급이 제한될 수 있어요. 앱에서 등록 카드번호부터 확인하세요.</li>
+<li><b>카드만 만들고 누리집·앱 등록을 안 했다</b> 발급 + 회원가입 + 카드 등록까지 해야 해요.</li>
+<li><b>반값 기준으로 계산했다</b> 기준금액 50% 인하는 2026년 9월 이용분까지였어요. 10월부터는 위 표의 원래 금액으로 계산해요.</li>
+<li><b>여행지 기준으로 생각했다</b> 기준금액은 내가 탄 곳이 아니라 <b>주민등록상 사는 지역</b>으로 정해져요.</li>
 </ol>
 
 <h2>바로 할 일</h2>
-<ol><li>K-패스(모두의카드) 카드가 없다면 카드사·은행에서 신용·체크카드 발급</li><li>모두의카드 앱·누리집 회원가입 후 카드 등록</li><li>매월 초 환급 예상액 확인 → 다음 달 초 7영업일 안에 카드사로 지급</li></ol>
+<ol class="steps"><li>K-패스(모두의카드) 카드가 없다면 카드사·은행에서 신용·체크카드 발급</li><li>모두의카드 앱·누리집 회원가입 후 카드 등록</li><li>매월 초 환급 예상액 확인 → 다음 달 초 7영업일 안에 카드사로 지급</li></ol>
 <p>서울 사는 사람은 9월부터 기후동행카드가 모두의카드와 합쳐졌어요. 서울 요금 비교는 아래 글에서 확인하세요.</p>
-<a class="go" href="https://korea-pass.kr">K-패스 누리집에서 내 환급금 확인하기 →</a><h2>다음으로 많이 보는 정보</h2><div class="cards"><a class="card" href="/climate-pass-2026/"><div class="t">기후동행카드 → 기후동행패스, 내 교통비는 어떻게 바뀌나</div><div class="m">30일권 충전하던 기후동행카드가 끝나고 ‘기후동행패스’로 바뀌었어요. 이제 따로 고를 필요 없이, 한 달 쓴 교통비에 맞춰 가장 싼 방식이 자동으로 적용돼요. 내 카드 등록부터 확인하세요.</div></a></div><h2>자주 묻는 질문</h2><dl class="faq"><dt>기본형·일반형·플러스형 중 하나를 골라야 하나요?</dt><dd>아니요. 매달 이용 내역을 비교해 가장 많이 돌려주는 방식이 자동 적용돼요. 서로 더해서 주지는 않아요.</dd><dt>65세 이상도 받을 수 있나요?</dt><dd>네. 2026년부터 어르신 유형이 생겨 기본형 환급률이 30%예요.</dd><dt>환급금은 언제 들어오나요?</dt><dd>이용한 달의 다음 달 초 7영업일 안에 카드사로 지급돼요.</dd></dl><h2>출처</h2><ul class="src"><li><a href="https://www.molit.go.kr/mta/USR/WPGE0201/m_37187/DTL.jsp" rel="nofollow">국토교통부 — 모두의카드 안내(정액제 환급 기준금액)</a></li><li><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148972791" rel="nofollow">대한민국 정책브리핑 — 모두의카드 출퇴근 시차시간 연말까지 연장</a></li><li><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148970488" rel="nofollow">대한민국 정책브리핑 — 매일 타는 대중교통, 이제는 더 많이 돌려받으세요 (환급 조건·일정)</a></li><li><a href="https://m.korea.kr/multi/visualNewsView.do?newsId=148974001" rel="nofollow">대한민국 정책브리핑 — 모두의카드 카드정보 현행화 안내</a></li><li><a href="https://news.bizwatch.co.kr/article/real_estate/2026/09/28/0004" rel="nofollow">비즈워치 — 반값 모두의 카드 9월 종료 (2026.9.28)</a></li><li><a href="https://blog.myezl.com/?p=4805" rel="nofollow">이즐(티머니) — 국토교통부 환급 예시</a></li><li><a href="https://news.seoul.go.kr/traffic/archives/519076" rel="nofollow">서울시 교통분야 누리집 — 모두의카드 적립 교통수단</a></li><li><a href="https://www.newsis.com/view/NISX20260120_0003483236" rel="nofollow">뉴시스 — K-패스 27개 카드사 신청 가능 (2026.1.20)</a></li><li><a href="https://www.shinhancard.com/pconts/html/card/micro/k_pass_micro.html" rel="nofollow">신한카드 — K-패스 이용 안내(제외 교통수단)</a></li><li><a href="https://korea-pass.kr" rel="nofollow">K-패스 공식 누리집</a></li></ul>
+<a class="go" href="https://korea-pass.kr">K-패스 누리집에서 내 환급금 확인하기 →</a><h2>다음으로 많이 보는 정보</h2><div class="cards"><a class="card" href="/climate-pass-2026/"><div class="t">기후동행카드 → 기후동행패스, 내 교통비는 어떻게 바뀌나</div><div class="m">30일권 충전하던 기후동행카드가 끝나고 ‘기후동행패스’로 바뀌었어요. 이제 따로 고를 필요 없이, 한 달 쓴 교통비에 맞춰 가장 싼 방식이 자동으로 적용돼요. 내 카드 등록부터 확인하세요.</div></a></div><h2>자주 묻는 질문</h2><dl class="faq"><dt>기본형·일반형·플러스형 중 하나를 골라야 하나요?</dt><dd>아니요. 매달 이용 내역을 비교해 가장 많이 돌려주는 방식이 자동 적용돼요. 서로 더해서 주지는 않아요.</dd><dt>65세 이상도 받을 수 있나요?</dt><dd>네. 2026년부터 어르신 유형이 생겨 기본형 환급률이 30%예요.</dd><dt>환급금은 언제 들어오나요?</dt><dd>이용한 달의 다음 달 초 7영업일 안에 카드사로 지급돼요.</dd></dl><h2>출처</h2><ul class="src"><li><a href="https://www.molit.go.kr/mta/USR/WPGE0201/m_37187/DTL.jsp" rel="nofollow">국토교통부 — 모두의카드 안내(정액제 환급 기준금액)</a></li><li><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148972791" rel="nofollow">대한민국 정책브리핑 — 모두의카드 출퇴근 시차시간 연말까지 연장</a></li><li><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148970488" rel="nofollow">대한민국 정책브리핑 — 매일 타는 대중교통, 이제는 더 많이 돌려받으세요 (환급 조건·일정)</a></li><li><a href="https://m.korea.kr/multi/visualNewsView.do?newsId=148974001" rel="nofollow">대한민국 정책브리핑 — 모두의카드 카드정보 현행화 안내</a></li><li><a href="https://news.bizwatch.co.kr/article/real_estate/2026/09/28/0004" rel="nofollow">비즈워치 — 반값 모두의 카드 9월 종료 (2026.9.28)</a></li><li><a href="https://news.seoul.go.kr/traffic/archives/519076" rel="nofollow">서울시 교통분야 누리집 — 모두의카드 적립 교통수단</a></li><li><a href="https://www.newsis.com/view/NISX20260120_0003483236" rel="nofollow">뉴시스 — K-패스 27개 카드사 신청 가능 (2026.1.20)</a></li><li><a href="https://www.shinhancard.com/pconts/html/card/micro/k_pass_micro.html" rel="nofollow">신한카드 — K-패스 이용 안내(제외 교통수단)</a></li><li><a href="https://korea-pass.kr" rel="nofollow">K-패스 공식 누리집</a></li></ul>
 <p class="note">이 사이트는 정부·지자체·공공기관의 공식 안내를 정리한 생활 정보 페이지입니다. 제도는 바뀔 수 있으니 신청 전 공식 누리집에서 최종 확인하세요.</p></main>
-<footer><div class="in"><a href="/">홈</a><a href="/about/">소개</a><a href="/contact/">문의</a><a href="/terms/">이용약관</a><a href="/privacy/">개인정보처리방침</a><br>운영: 머니프레스 편집팀 · help@heyinfo.co.kr</div></footer>
+<footer><div class="in"><a href="/">홈</a><a href="/about/">소개</a><a href="/editorial/">출처·수정 원칙</a><a href="/contact/">문의</a><a href="/terms/">이용약관</a><a href="/privacy/">개인정보처리방침</a><br>운영: 머니프레스 편집팀 · help@heyinfo.co.kr</div></footer>
 </body></html>

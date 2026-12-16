@@ -33,10 +33,27 @@ section{margin:0 0 8px}ol,ul{padding-left:20px}li{margin:4px 0}
 .src{font-size:13.5px}.src li{margin:2px 0}
 .hero{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:12px 0}
 .hero h1{margin-top:0}
+/* 토스식 컴포넌트 */
+body{background:#f2f4f6}h1{font-size:25px;letter-spacing:-.4px}
+h2{font-size:20px;border-left:0;padding-left:0;margin:36px 0 12px;letter-spacing:-.3px}
+.sum,.calc,.res,table{border:0;border-radius:16px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.nav .in{max-width:760px;margin:0 auto;padding:0 10px;display:flex;gap:4px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.nav a{display:inline-block;padding:11px 10px;font-size:14.5px;font-weight:600;color:var(--sub)!important}.nav a.on{color:var(--ink)!important;box-shadow:inset 0 -2px 0 var(--ink)}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.kpi div{background:#fff;border-radius:16px;padding:14px 10px;text-align:center}
+.kpi b{display:block;font-size:22px;color:var(--navy);letter-spacing:-.5px;line-height:1.25}.kpi span{font-size:12.5px;color:var(--sub);line-height:1.4;display:block;margin-top:4px}
+.pc{background:#fff;border-radius:16px;padding:16px;margin:10px 0}.pc .who{font-size:13px;color:var(--sub)}.pc .h{font-weight:800;font-size:17px;margin:2px 0 10px}
+.pc .row{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid #f0f1f3;font-size:15px}.pc .row.best{color:var(--navy);font-weight:800}.pc .row.best::after{content:"자동 적용";font-size:11.5px;background:var(--navy);color:#fff;border-radius:6px;padding:1px 6px;margin-left:6px;align-self:center;order:3}
+.pc .row span:last-child{margin-left:auto}
+.trap{counter-reset:t;list-style:none;padding:0;margin:10px 0}.trap li{counter-increment:t;background:#fff;border-radius:16px;padding:14px 16px 14px 52px;margin:8px 0;position:relative;font-size:15px}
+.trap li::before{content:counter(t);position:absolute;left:16px;top:14px;width:24px;height:24px;border-radius:50%;background:#ffe8e8;color:#e03131;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+.trap li b:first-child{display:block;font-size:16px;margin-bottom:2px}
+.steps{list-style:none;padding:0;counter-reset:s}.steps li{counter-increment:s;display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:16px;padding:14px 16px;margin:8px 0}
+.steps li::before{content:counter(s);flex:0 0 26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.chk{font-size:13px;color:var(--sub);background:#fff;border-radius:12px;padding:10px 14px;margin:10px 0}
 .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0}.tw table{min-width:100%}.tw th{width:auto;white-space:nowrap}.tw td.n{white-space:nowrap}
 </style></head><body>
-<div class="top"><div class="in"><a href="/">머니프레스</a><a class="s" href="/about/">소개</a></div></div>
+<div class="top"><div class="in"><a href="/">머니프레스</a><a class="s" href="/about/">소개</a></div></div><nav class="nav"><div class="in"><a href="/">전체</a><a href="/category/transport/">교통비 아끼기</a><a href="/category/telecom/">통신비·고정비</a><a href="/category/points/">포인트·앱테크</a></div></nav>
 <main><h1>개인정보처리방침</h1><p>머니프레스(이하 “사이트”)는 회원가입이나 개인정보 입력 기능이 없습니다.</p><h2>수집하는 정보</h2><p>사이트는 방문 통계와 광고 제공을 위해 Google 애널리틱스, Google 애드센스 등 제3자 서비스의 쿠키를 사용할 수 있습니다. 이 과정에서 접속 기기·브라우저 정보, 방문 페이지 등이 해당 서비스에 의해 수집될 수 있습니다.</p><h2>광고 쿠키</h2><p>Google을 비롯한 제3자 공급업체는 쿠키를 사용해 사용자의 이전 방문 기록을 바탕으로 광고를 게재합니다. 사용자는 <a href="https://adssettings.google.com">Google 광고 설정</a>에서 맞춤 광고를 끌 수 있습니다.</p><h2>문의</h2><p>머니프레스 편집팀 · help@heyinfo.co.kr</p><p class="upd">시행일 2026-12-16</p>
 <p class="note">이 사이트는 정부·지자체·공공기관의 공식 안내를 정리한 생활 정보 페이지입니다. 제도는 바뀔 수 있으니 신청 전 공식 누리집에서 최종 확인하세요.</p></main>
-<footer><div class="in"><a href="/">홈</a><a href="/about/">소개</a><a href="/contact/">문의</a><a href="/terms/">이용약관</a><a href="/privacy/">개인정보처리방침</a><br>운영: 머니프레스 편집팀 · help@heyinfo.co.kr</div></footer>
+<footer><div class="in"><a href="/">홈</a><a href="/about/">소개</a><a href="/editorial/">출처·수정 원칙</a><a href="/contact/">문의</a><a href="/terms/">이용약관</a><a href="/privacy/">개인정보처리방침</a><br>운영: 머니프레스 편집팀 · help@heyinfo.co.kr</div></footer>
 </body></html>
