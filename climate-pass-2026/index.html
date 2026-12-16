@@ -56,6 +56,33 @@ section{margin:0 0 8px}ol,ul{padding-left:20px}li{margin:4px 0}
 </table></div>
 <p>세 가지 중 하나를 고르는 게 아니라, <b>그달 내가 쓴 교통비 기준으로 가장 유리한 방식이 자동 적용</b>돼요.</p>
 
+
+<h2>내 교통비 넣고 바로 계산하기</h2>
+<div class="calc" id="cp">
+<label class="fl">나는<select id="cpT"><option value="0">일반</option><option value="1">청년(19~39세)·어르신·두자녀</option><option value="2">세자녀</option><option value="3">저소득</option></select></label>
+<label class="fl">한 달 버스·지하철 요금 합계<small>1회 3천원 미만 버스·지하철</small><input id="cpA" type="number" inputmode="numeric" value="70000" step="1000"></label>
+<label class="fl">한 달 광역버스·GTX 등 요금<small>없으면 0</small><input id="cpB" type="number" inputmode="numeric" value="0" step="1000"></label>
+</div>
+<div class="res" id="cpR"></div>
+<script>(function(){var R=[.2,.3,.5,.533],G=[62000,55000,45000,45000],P=[100000,90000,80000,80000];
+function f(n){return Math.round(n).toLocaleString('ko-KR')+'원'}
+function run(){var t=+document.getElementById('cpT').value,a=Math.max(0,+document.getElementById('cpA').value||0),b=Math.max(0,+document.getElementById('cpB').value||0),tot=a+b;
+var opts=[['환급형('+(R[t]*100).toFixed(1).replace('.0','')+'% 돌려받기)',tot*(1-R[t])]];
+if(b===0)opts.push(['정액형 일반(최대 '+f(G[t])+')',Math.min(tot,G[t])]);
+opts.push(['정액형 플러스(최대 '+f(P[t])+')',Math.min(tot,P[t])]);
+opts.sort(function(x,y){return x[1]-y[1]});var best=opts[0];
+document.getElementById('cpR').innerHTML='<div class="big">실제 내는 돈 약 <b>'+f(best[1])+'</b></div><p>자동 적용될 방식: <b>'+best[0]+'</b> · 원래 요금 '+f(tot)+' → <b>'+f(tot-best[1])+' 아낌</b></p><p style="font-size:13px;color:#5b6573">서울시 공개 요금표로 계산한 추정치예요. 실제 금액은 K-패스 누리집·앱의 예상 환급금에서 확인하세요.'+(b>0?' 광역 이용이 있으면 정액형 일반은 계산에서 뺐어요.':'')+'</p>'}
+['cpT','cpA','cpB'].forEach(function(id){document.getElementById(id).addEventListener('input',run)});run()})()</script>
+
+<h2>사람별로 계산해 보면</h2>
+<div class="tw"><table>
+<tr><th>상황</th><th>한 달 교통비</th><th>환급형</th><th>정액형 일반</th><th>결과</th></tr>
+<tr><td>가끔 타는 직장인 (일반)</td><td class="n">50,000원</td><td class="n">40,000원</td><td class="n">50,000원</td><td>환급형이 이득</td></tr>
+<tr><td>매일 출퇴근 (일반)</td><td class="n">90,000원</td><td class="n">72,000원</td><td class="n">62,000원</td><td><b>정액형</b>이 1만원 이득</td></tr>
+<tr><td>통학하는 청년</td><td class="n">80,000원</td><td class="n">56,000원</td><td class="n">55,000원</td><td>정액형이 1천원 이득</td></tr>
+</table></div>
+<p>손익이 갈리는 지점은 <b>일반 77,500원</b>(62,000 ÷ 0.8), <b>청년·어르신·두자녀 약 78,600원</b>(55,000 ÷ 0.7)이에요. 이보다 많이 타면 정액형, 적게 타면 환급형이 적용돼 더 싸요. 어차피 자동으로 골라주니, <b>카드 등록만 해 두면 손해 볼 일은 없어요.</b></p>
+
 <h2>청년 나이가 39세까지 늘었어요</h2>
 <p>청년 기준이 만 19~34세에서 <b>만 19~39세</b>로 넓어졌어요. 만 35~39세는 한 달 5만5천원 미만으로 타면 30% 환급, 그 이상이면 청년 정액형이 적용돼요.</p>
 
